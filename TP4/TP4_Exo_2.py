@@ -3,7 +3,7 @@ moyenne = 0.0
 notes = []
 
 for i in range(nombreEtudiants):
-    nbchoix = int(input(f"Donnez la note du premier étudiant {i+1} : "))
+    nbchoix = float(input(f"Donnez la note du premier étudiant {i+1} : "))
     notes.append(nbchoix)
     moyenne = moyenne + nbchoix
 
